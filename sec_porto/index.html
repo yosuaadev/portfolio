@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>yosuadev | Frontend Developer & Data Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of yosuaadev - Frontend Developer specializing in Web Development and Data Applications"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="nav" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo">yosuadev</a>
+
+        <nav class="nav-menu" id="navMenu">
+          <a href="#hero" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="#contact" class="nav-cta">Hire Me</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+          <a href="#hero" class="mobile-link">Home</a>
+          <a href="#about" class="mobile-link">About</a>
+          <a href="#services" class="mobile-link">Services</a>
+          <a href="#projects" class="mobile-link">Projects</a>
+          <a href="#experience" class="mobile-link">Experience</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-tag scroll-reveal">
+              <span class="tag-line"></span>
+              <span class="tag-text">Frontend Developer & Data Enthusiast</span>
+            </div>
+            <h1 class="hero-title scroll-reveal">
+              Building Digital<br />
+              <span class="accent">Experiences</span><br />
+              with Code & Data
+            </h1>
+            <p class="hero-desc scroll-reveal">
+              Saya seorang developer yang passionate dalam membangun aplikasi
+              web modern dan solusi data. Dari dashboard analitik hingga website
+              interaktif, saya menghadirkan ide menjadi kenyataan.
+            </p>
+            <div class="hero-buttons scroll-reveal">
+              <a href="#projects" class="btn btn-primary">
+                <span>Lihat Proyek</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+            <div class="hero-stats scroll-reveal">
+              <div class="stat-item">
+                <span class="stat-num">10+</span>
+                <span class="stat-label">Proyek Selesai</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">3+</span>
+                <span class="stat-label">Tahun Pengalaman</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-num">5+</span>
+                <span class="stat-label">Tech Stack</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-wrapper scroll-reveal">
+            <div class="hero-image">
+              <img
+                src="assets/images/profile.png"
+                alt="yosuaadev - Frontend Developer"
+                loading="eager"
+              />
+              <div class="hero-image-glow"></div>
+            </div>
+            <div class="hero-floating-tag" id="floatingTag">
+              <i data-lucide="code-2" class="icon-sm"></i>
+              <span>Available for work</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-indicator">
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+          <span>Scroll down</span>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-image scroll-reveal">
+              <div class="about-image-wrapper">
+                <img
+                  src="assets/images/profile.png"
+                  alt="About yosuaadev"
+                  loading="lazy"
+                />
+                <div class="about-experience-badge">
+                  <span class="exp-num">3+</span>
+                  <span class="exp-text">Tahun<br />Pengalaman</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-content">
+              <div class="section-tag scroll-reveal">
+                <span class="tag-line"></span>
+                <span class="tag-text">Tentang Saya</span>
+              </div>
+              <h2 class="section-title scroll-reveal">
+                Developer yang Suka<br /><span class="accent"
+                  >Ngulik & Belajar</span
+                >
+              </h2>
+              <p class="about-text scroll-reveal">
+                Halo! Saya <strong>yosuaade</strong>, seorang Frontend Developer
+                dan Data Enthusiast yang berbasis di Indonesia. Saya memiliki
+                passion dalam membangun aplikasi web yang tidak hanya terlihat
+                bagus, tetapi juga berfungsi dengan baik.
+              </p>
+              <p class="about-text scroll-reveal">
+                Keahlian saya mencakup pengembangan web dengan PHP, JavaScript,
+                dan Python, serta membangun aplikasi data dan dashboard
+                analitik. Saya juga familiar dengan desain UI/UX menggunakan
+                Figma untuk memastikan setiap proyek memiliki tampilan yang
+                profesional.
+              </p>
+              <div class="about-info scroll-reveal">
+                <div class="info-item">
+                  <i data-lucide="map-pin" class="icon-sm"></i>
+                  <span>Indonesia</span>
+                </div>
+                <div class="info-item">
+                  <i data-lucide="mail" class="icon-sm"></i>
+                  <span>yosuaade10@gmail.com</span>
+                </div>
+                <div class="info-item">
+                  <i data-lucide="graduation-cap" class="icon-sm"></i>
+                  <span>Teknik Informatika</span>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary scroll-reveal">
+                <span>Mari Berkolaborasi</span>
+                <i data-lucide="arrow-right" class="icon-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag scroll-reveal">
+              <span class="tag-line"></span>
+              <span class="tag-text">Layanan</span>
+            </div>
+            <h2 class="section-title scroll-reveal">
+              Apa yang Bisa Saya<br /><span class="accent">Bantu</span>
+            </h2>
+            <p class="section-subtitle scroll-reveal">
+              Saya menawarkan solusi digital yang disesuaikan dengan kebutuhan
+              Anda
+            </p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card scroll-reveal">
+              <div class="service-icon">
+                <i data-lucide="globe"></i>
+              </div>
+              <h3 class="service-title">Web Development</h3>
+              <p class="service-desc">
+                Membangun website modern dan responsif menggunakan HTML, CSS,
+                JavaScript, dan PHP. Dari landing page hingga web application
+                yang kompleks.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Company Profile
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Landing Page
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Web Application
+                </li>
+                <li><i data-lucide="check" class="icon-xs"></i> E-Commerce</li>
+              </ul>
+            </div>
+            <div class="service-card scroll-reveal">
+              <div class="service-icon">
+                <i data-lucide="bar-chart-3"></i>
+              </div>
+              <h3 class="service-title">Data Applications</h3>
+              <p class="service-desc">
+                Membuat dashboard analitik, sistem manajemen data, dan aplikasi
+                berbasis data menggunakan Python, SQL, dan teknologi modern
+                lainnya.
+              </p>
+              <ul class="service-list">
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Data Dashboard
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Data Visualization
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Reporting System
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Analytics Tools
+                </li>
+              </ul>
+            </div>
+            <div class="service-card scroll-reveal">
+              <div class="service-icon">
+                <i data-lucide="palette"></i>
+              </div>
+              <h3 class="service-title">UI/UX Design</h3>
+              <p class="service-desc">
+                Mendesain antarmuka yang intuitif dan menarik menggunakan Figma.
+                Fokus pada pengalaman pengguna yang optimal dan estetika modern.
+              </p>
+              <ul class="service-list">
+                <li><i data-lucide="check" class="icon-xs"></i> Wireframing</li>
+                <li><i data-lucide="check" class="icon-xs"></i> Prototyping</li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> Design System
+                </li>
+                <li>
+                  <i data-lucide="check" class="icon-xs"></i> User Research
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack Section -->
+      <section class="tech-stack section" id="tech-stack">
+        <div class="container">
+          <div class="section-header centered">
+            <div class="section-tag scroll-reveal">
+              <span class="tag-line"></span>
+              <span class="tag-text">Tech Stack</span>
+            </div>
+            <h2 class="section-title scroll-reveal">
+              Teknologi yang Saya<br /><span class="accent">Kuasai</span>
+            </h2>
+            <p class="section-subtitle scroll-reveal">
+              Kombinasi teknologi modern untuk solusi terbaik
+            </p>
+          </div>
+          <div class="tech-grid">
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon php">
+                <i data-lucide="server"></i>
+              </div>
+              <span class="tech-name">PHP</span>
+              <span class="tech-level">Advanced</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon sql">
+                <i data-lucide="database"></i>
+              </div>
+              <span class="tech-name">SQL</span>
+              <span class="tech-level">Advanced</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon python">
+                <i data-lucide="terminal"></i>
+              </div>
+              <span class="tech-name">Python</span>
+              <span class="tech-level">Intermediate</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon figma">
+                <i data-lucide="pen-tool"></i>
+              </div>
+              <span class="tech-name">Figma</span>
+              <span class="tech-level">Advanced</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon html">
+                <i data-lucide="code"></i>
+              </div>
+              <span class="tech-name">HTML/CSS</span>
+              <span class="tech-level">Advanced</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon js">
+                <i data-lucide="braces"></i>
+              </div>
+              <span class="tech-name">JavaScript</span>
+              <span class="tech-level">Intermediate</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon react">
+                <i data-lucide="atom"></i>
+              </div>
+              <span class="tech-name">React</span>
+              <span class="tech-level">Beginner</span>
+            </div>
+            <div class="tech-item scroll-reveal">
+              <div class="tech-icon git">
+                <i data-lucide="git-branch"></i>
+              </div>
+              <span class="tech-name">Git</span>
+              <span class="tech-level">Intermediate</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-tag scroll-reveal">
+              <span class="tag-line"></span>
+              <span class="tag-text">Proyek</span>
+            </div>
+            <h2 class="section-title scroll-reveal">
+              Featured<br /><span class="accent">Projects</span>
+            </h2>
+            <p class="section-subtitle scroll-reveal">
+              Studi kasus dari proyek-proyek yang telah saya kerjakan
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card scroll-reveal">
+              <div class="project-image">
+                <img
+                  src="assets/images/project-1.png"
+                  alt="E-Commerce Dashboard"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/yosuaadev/ecommerce-dashboard"
+                    target="_blank"
+                    class="project-link"
+                  >
+                    <i data-lucide="external-link"></i>
+                    <span>Lihat Detail</span>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">PHP</span>
+                  <span class="tag">MySQL</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <h3 class="project-title">E-Commerce Dashboard</h3>
+                <p class="project-desc">
+                  Dashboard manajemen toko online lengkap dengan analitik
+                  penjualan, manajemen produk, dan sistem laporan otomatis.
+                </p>
+              </div>
+            </article>
+            <article class="project-card scroll-reveal">
+              <div class="project-image">
+                <img
+                  src="assets/images/project-2.png"
+                  alt="Data Analytics Platform"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/yosuaadev/data-analytics-platform"
+                    target="_blank"
+                    class="project-link"
+                  >
+                    <i data-lucide="external-link"></i>
+                    <span>Lihat Detail</span>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">SQL</span>
+                  <span class="tag">Chart.js</span>
+                </div>
+                <h3 class="project-title">Data Analytics Platform</h3>
+                <p class="project-desc">
+                  Platform analitik data bisnis dengan visualisasi interaktif,
+                  dashboard real-time, dan sistem reporting terotomatisasi.
+                </p>
+              </div>
+            </article>
+            <article class="project-card scroll-reveal">
+              <div class="project-image">
+                <img
+                  src="assets/images/project-3.png"
+                  alt="Task Management App"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/yosuaadev/data-task-management"
+                    target="_blank"
+                    class="project-link"
+                  >
+                    <i data-lucide="external-link"></i>
+                    <span>Lihat Detail</span>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">HTML/CSS</span>
+                  <span class="tag">LocalStorage</span>
+                </div>
+                <h3 class="project-title">Task Management App</h3>
+                <p class="project-desc">
+                  Aplikasi manajemen tugas dengan fitur kanban board,
+                  drag-and-drop, dan sistem prioritas untuk meningkatkan
+                  produktivitas.
+                </p>
+              </div>
+            </article>
+            <article class="project-card scroll-reveal">
+              <div class="project-image">
+                <img
+                  src="assets/images/project-4.png"
+                  alt="Weather Dashboard"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://github.com/yosuaadev/weather-dashboard"
+                    target="_blank"
+                    class="project-link"
+                  >
+                    <i data-lucide="external-link"></i>
+                    <span>Lihat Detail</span>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">API</span>
+                  <span class="tag">CSS</span>
+                </div>
+                <h3 class="project-title">Weather Dashboard</h3>
+                <p class="project-desc">
+                  Aplikasi prakiraan cuaca real-time dengan integrasi API,
+                  tampilan grafik suhu, dan dukungan multi-lokasi.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="experience section" id="experience">
+        <div class="container">
+          <div class="section-header centered">
+            <div class="section-tag scroll-reveal">
+              <span class="tag-line"></span>
+              <span class="tag-text">Pengalaman</span>
+            </div>
+            <h2 class="section-title scroll-reveal">
+              Perjalanan &<br /><span class="accent">Pencapaian</span>
+            </h2>
+            <p class="section-subtitle scroll-reveal">
+              Pengalaman organisasi dan kompetisi yang saya ikuti
+            </p>
+          </div>
+          <div class="experience-wrapper">
+            <!-- Organizations -->
+            <div class="experience-col">
+              <h3 class="exp-col-title scroll-reveal">
+                <i data-lucide="users"></i>
+                Pengalaman Organisasi
+              </h3>
+              <div class="timeline">
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2023 - Sekarang</span>
+                    <h4 class="timeline-title">Ketua Divisi Teknologi</h4>
+                    <p class="timeline-org">
+                      Himpunan Mahasiswa Teknik Informatika
+                    </p>
+                    <p class="timeline-desc">
+                      Memimpin tim teknologi dalam pengembangan website
+                      organisasi dan sistem informasi internal.
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2022 - 2023</span>
+                    <h4 class="timeline-title">Anggota Aktif</h4>
+                    <p class="timeline-org">UKM Programming & Robotics</p>
+                    <p class="timeline-desc">
+                      Mengikuti pelatihan programming dan berkontribusi dalam
+                      proyek-proyek open source kampus.
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2022 - Sekarang</span>
+                    <h4 class="timeline-title">Web Developer Volunteer</h4>
+                    <p class="timeline-org">Komunitas Teknologi Lokal</p>
+                    <p class="timeline-desc">
+                      Membantu UMKM lokal dalam pembuatan website dan memberikan
+                      pelatihan dasar teknologi.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Competitions -->
+            <div class="experience-col">
+              <h3 class="exp-col-title scroll-reveal">
+                <i data-lucide="trophy"></i>
+                Kompetisi
+              </h3>
+              <div class="timeline">
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot accent-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2024</span>
+                    <h4 class="timeline-title">
+                      Finalis - Web Development Competition
+                    </h4>
+                    <p class="timeline-org">Kompetisi Nasional TI</p>
+                    <p class="timeline-desc">
+                      Masuk 10 besar kompetisi pengembangan website nasional
+                      dengan proyek dashboard analitik.
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot accent-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2023</span>
+                    <h4 class="timeline-title">
+                      Juara 2 - Data Visualization Challenge
+                    </h4>
+                    <p class="timeline-org">Hackathon Data Science</p>
+                    <p class="timeline-desc">
+                      Meraih juara kedua dalam kompetisi visualisasi data dengan
+                      proyek analisis tren pasar.
+                    </p>
+                  </div>
+                </div>
+                <div class="timeline-item scroll-reveal">
+                  <div class="timeline-dot accent-dot"></div>
+                  <div class="timeline-content">
+                    <span class="timeline-date">2023</span>
+                    <h4 class="timeline-title">
+                      Peserta - Competitive Programming
+                    </h4>
+                    <p class="timeline-org">ACM-ICPC Regional</p>
+                    <p class="timeline-desc">
+                      Berpartisipasi dalam kompetisi pemrograman kompetitif
+                      tingkat regional sebagai tim universitas.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="section-tag scroll-reveal">
+                <span class="tag-line"></span>
+                <span class="tag-text">Kontak</span>
+              </div>
+              <h2 class="section-title scroll-reveal">
+                Mari<br /><span class="accent">Berkolaborasi</span>
+              </h2>
+              <p class="contact-text scroll-reveal">
+                Punya ide proyek atau ingin berdiskusi? Jangan ragu untuk
+                menghubungi saya. Saya terbuka untuk kolaborasi, freelance, dan
+                kesempatan menarik lainnya.
+              </p>
+              <div class="contact-details scroll-reveal">
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i data-lucide="mail"></i>
+                  </div>
+                  <div class="contact-item-content">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">yosuaade10@gmail.com</span>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i data-lucide="map-pin"></i>
+                  </div>
+                  <div class="contact-item-content">
+                    <span class="contact-label">Lokasi</span>
+                    <span class="contact-value">Indonesia</span>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i data-lucide="clock"></i>
+                  </div>
+                  <div class="contact-item-content">
+                    <span class="contact-label">Response Time</span>
+                    <span class="contact-value">Within 24 hours</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-wrapper scroll-reveal">
+              <form class="contact-form" id="contactForm" novalidate>
+                <!-- Hidden CSRF token field - uncomment when integrating with PHP backend -->
+                <!-- <input type="hidden" name="csrf_token" value="<?php // echo $_SESSION['csrf_token']; ?>" /> -->
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name"
+                      >Nama Lengkap <span class="required">*</span></label
+                    >
+                    <input
+                      type="text"
+                      id="name"
+                      name="nama_lengkap"
+                      placeholder="Masukkan nama Anda"
+                      required
+                    />
+                    <span class="form-error" id="nama_lengkapError"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="email"
+                      >Email <span class="required">*</span></label
+                    >
+                    <input
+                      type="email"
+                      id="email"
+                      name="email_pengirim"
+                      placeholder="nama@email.com"
+                      required
+                    />
+                    <span class="form-error" id="email_pengirimError"></span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="message"
+                    >Pesan <span class="required">*</span></label
+                  >
+                  <textarea
+                    id="message"
+                    name="pesan"
+                    rows="5"
+                    placeholder="Ceritakan tentang proyek atau ide Anda..."
+                    required
+                  ></textarea>
+                  <span class="form-error" id="pesanError"></span>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary btn-full"
+                  id="submitBtn"
+                >
+                  <span class="btn-text">Kirim Pesan</span>
+                  <span class="btn-loading" style="display: none">
+                    <i data-lucide="loader-2" class="spin"></i> Mengirim...
+                  </span>
+                </button>
+                <div class="form-success" id="formSuccess">
+                  <i data-lucide="check-circle"></i>
+                  <span
+                    >Pesan berhasil dikirim! Saya akan menghubungi Anda
+                    segera.</span
+                  >
+                </div>
+                <div class="form-error-message" id="formError">
+                  <i data-lucide="alert-circle"></i>
+                  <span>Terjadi kesalahan. Silakan coba lagi.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="footer-logo">yosuadev</a>
+            <p class="footer-tagline">
+              Building digital experiences with code and data. Passionate about
+              creating meaningful solutions.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <nav>
+              <a href="#hero">Home</a>
+              <a href="#about">About</a>
+              <a href="#projects">Projects</a>
+              <a href="#contact">Contact</a>
+            </nav>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-title">Services</h4>
+            <nav>
+              <a href="#services">Web Development</a>
+              <a href="#services">Data Applications</a>
+              <a href="#services">UI/UX Design</a>
+            </nav>
+          </div>
+          <div class="footer-social-links">
+    <!-- GitHub -->
+    <a href="https://github.com/yosuaadev" target="_blank" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/yosua-ade-2b549041a/?skipRedirect=true" target="_blank" aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+
+    <!-- Instagram -->
+    <a href="https://instagram.com/yosuaaden_" target="_blank" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+    </a>
+
+    <!-- Email (Mail) -->
+    <a href="mailto:yosuaade10@email.com" aria-label="Email">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+</div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 yosuadev All rights reserved.</p>
+          <p>Built with passion</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- Coming Soon Toast -->
+    <div class="toast" id="toast">
+      <i data-lucide="info"></i>
+      <span>Coming soon!</span>
+    </div>
+
+    <!-- SDK EmailJS -->
+    <script type="text/javascript" src="https://unpkg.com/emailjs-com@3.2.0/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init("maG_5AUWS5wMNIhte");
+       })();
+    </script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
